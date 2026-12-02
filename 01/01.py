@@ -11,8 +11,11 @@ for id in ids:
     else:
         countids[id] += 1
 
+# sort according to number of occurences
 sorted_ids = sorted(countids.items(), key=lambda item: item[1], reverse=True)
 topthree = sorted_ids[:3]
+
+# calculate answer
 sum = 1
 for key, value in topthree:
     sum *= int(key)
